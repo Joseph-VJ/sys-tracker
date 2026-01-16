@@ -1,12 +1,12 @@
 [package]
-name = "tauri-app"
+name = "system-monitor"
 version = "0.1.0"
 description = "System Activity Tracker - Offline hardware and software monitoring"
 authors = ["System Tracker"]
 edition = "2021"
 
 [lib]
-name = "tauri_app_lib"
+name = "system_monitor_lib"
 crate-type = ["staticlib", "cdylib", "rlib"]
 
 [build-dependencies]
