@@ -63,6 +63,8 @@ An ultra-lightweight system monitoring application built with Tauri 2.0, Rust, a
    ```powershell
    npm run tauri build
    ```
+   The Windows installer and `system-monitor.exe` will be generated under:
+   `src-tauri/target/release/bundle/`.
 
    For development with hot reload:
    ```powershell
