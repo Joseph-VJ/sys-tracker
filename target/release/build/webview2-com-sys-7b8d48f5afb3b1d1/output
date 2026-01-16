@@ -1,0 +1,2 @@
+cargo:rustc-link-search=native=F:\opus-4.5\tracker-app-for-system-data\target\release\build\webview2-com-sys-7b8d48f5afb3b1d1\out\x64
+cargo:rustc-link-lib=advapi32
